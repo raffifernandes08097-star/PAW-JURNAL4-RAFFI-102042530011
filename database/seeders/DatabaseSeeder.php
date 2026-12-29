@@ -27,7 +27,7 @@ class DatabaseSeeder extends Seeder
 
         // 2. Akun Mahasiswa Default
         $mahasiswa1 = User::updateOrCreate(
-            ['email' => 'mahasiswa@celoe.test'],
+            ['email' => 'raffi@celoe.test'],
             [
                 'name' => 'Raffi Fernandes',
                 'password' => Hash::make('mahasiswa123'),
@@ -38,7 +38,7 @@ class DatabaseSeeder extends Seeder
 
         // Mahasiswa Tambahan (Modul 4)
         $mahasiswa2 = User::updateOrCreate(
-            ['email' => 'mahasiswa2@celoe.test'],
+            ['email' => 'tasya@celoe.test'],
             [
                 'name' => 'Annatasya hafitzah',
                 'password' => Hash::make('mahasiswa123'),
