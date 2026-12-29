@@ -45,7 +45,7 @@ class DatabaseSeeder extends Seeder
                 'role' => 'mahasiswa',
                 'nomor_induk' => '1301210002',
             ]
-        );-
+        );
 
         // 3. Mata Kuliah Dasar (Modul 3)
         $course1 = MataKuliah::updateOrCreate(
